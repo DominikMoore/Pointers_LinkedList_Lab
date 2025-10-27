@@ -13,7 +13,6 @@ private:
         Node* next;
         Node(Book* bookPtr) : data(bookPtr), next(nullptr) {}
     };
-
     Node* head;// Vector of Book pointers...
     //  Replace with a node structure struct/class definition
     //  and a variable to reference the pointer to the head of your list
